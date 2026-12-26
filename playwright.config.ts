@@ -25,7 +25,7 @@ export default defineConfig({
 
   use: {
     baseURL: 'https://opensource-demo.orangehrmlive.com',
-    headless: false,
+    headless: process.env.CI ? true : false,
     screenshot: 'only-on-failure',
     trace: 'on-first-retry',
     video:'on-all-retries'
@@ -33,8 +33,8 @@ export default defineConfig({
 
   projects: [
     {
-      name: 'webkit',
-      use: { ...devices['Desktop webkit'] }
+      name: 'chromium',
+      use: { ...devices['Desktop Chrome'] }
     }
   ]
 
