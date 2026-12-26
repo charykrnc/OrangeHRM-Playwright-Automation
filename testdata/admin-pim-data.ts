@@ -1,0 +1,101 @@
+export const adminPimTestData = {
+  admin: {
+    knownUsername: 'Admin',
+    knownRole: 'Admin',
+    knownStatus: 'Enabled',
+    roles: ['Admin', 'ESS'],
+    statuses: ['Enabled', 'Disabled'],
+    missingUsernames: [
+      'qa_missing_admin_001',
+      'qa_missing_admin_002',
+      'qa_missing_admin_003',
+      'qa_missing_admin_004',
+      'qa_missing_admin_005',
+      'qa_missing_admin_006',
+      'qa_missing_admin_007',
+      'qa_missing_admin_008',
+      'qa_missing_admin_009',
+      'qa_missing_admin_010',
+      'qa_missing_admin_011',
+      'qa_missing_admin_012',
+      'qa_missing_admin_013',
+      'qa_missing_admin_014'
+    ],
+    missingEmployeeNames: [
+      'qa_missing_employee_001',
+      'qa_missing_employee_002',
+      'qa_missing_employee_003',
+      'qa_missing_employee_004',
+      'qa_missing_employee_005',
+      'qa_missing_employee_006',
+      'qa_missing_employee_007',
+      'qa_missing_employee_008',
+      'qa_missing_employee_009',
+      'qa_missing_employee_010',
+      'qa_missing_employee_011',
+      'qa_missing_employee_012',
+      'qa_missing_employee_013',
+      'qa_missing_employee_014',
+      'qa_missing_employee_015',
+      'qa_missing_employee_016',
+      'qa_missing_employee_017',
+      'qa_missing_employee_018',
+      'qa_missing_employee_019',
+      'qa_missing_employee_020'
+    ]
+  },
+  pim: {
+    missingEmployeeIds: [
+      '9801',
+      '9802',
+      '9803',
+      '9804',
+      '9805',
+      '9806',
+      '9807',
+      '9808',
+      '9809',
+      '9810',
+      '9811',
+      '9812',
+      '9813',
+      '9814',
+      '9815'
+    ],
+    missingEmployeeNames: [
+      'qa_missing_pim_employee_001',
+      'qa_missing_pim_employee_002',
+      'qa_missing_pim_employee_003',
+      'qa_missing_pim_employee_004',
+      'qa_missing_pim_employee_005',
+      'qa_missing_pim_employee_006',
+      'qa_missing_pim_employee_007',
+      'qa_missing_pim_employee_008',
+      'qa_missing_pim_employee_009',
+      'qa_missing_pim_employee_010',
+      'qa_missing_pim_employee_011',
+      'qa_missing_pim_employee_012',
+      'qa_missing_pim_employee_013',
+      'qa_missing_pim_employee_014',
+      'qa_missing_pim_employee_015',
+      'qa_missing_pim_employee_016',
+      'qa_missing_pim_employee_017',
+      'qa_missing_pim_employee_018',
+      'qa_missing_pim_employee_019',
+      'qa_missing_pim_employee_020'
+    ],
+    employmentStatuses: [
+      'Freelance',
+      'Full-Time Contract',
+      'Full-Time Permanent',
+      'Full-Time Probation',
+      'Part-Time Contract',
+      'Part-Time Internship'
+    ],
+    includeOptions: [
+      'Current Employees Only',
+      'Current and Past Employees',
+      'Past Employees Only'
+    ]
+  }
+} as const;

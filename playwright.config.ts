@@ -1,7 +1,9 @@
 
 import { defineConfig, devices } from '@playwright/test';
 
-declare const process: { env: { CI?: string } };
+declare const process: { env: { CI?: string; GITHUB_ACTIONS?: string } };
+
+const githubReporters = process.env.GITHUB_ACTIONS ? [['github'] as const] : [];
 
 export default defineConfig({
 
@@ -14,21 +16,25 @@ export default defineConfig({
   workers: process.env.CI ? 2 : undefined,
 
   reporter: [
-    ['html', { open: 'never' }],
-    ['junit', { outputFile: 'test-results/results.xml' }]
+    ...githubReporters,
+    ['./utility/console-progress-reporter.ts'],
+    ['html', { open: process.env.CI ? 'never' : 'show' }],
+    ['junit', { outputFile: 'test-results/results.xml' }],
+    ['./utility/summary-html-reporter.ts', { outputDir: 'custom-report' }]
   ],
 
   use: {
     baseURL: 'https://opensource-demo.orangehrmlive.com',
-    headless: true,
+    headless: false,
     screenshot: 'only-on-failure',
-    trace: 'on-first-retry'
+    trace: 'on-first-retry',
+    video:'on-all-retries'
   },
 
   projects: [
     {
-      name: 'chromium',
-      use: { ...devices['Desktop Chrome'] }
+      name: 'webkit',
+      use: { ...devices['Desktop webkit'] }
     }
   ]
 

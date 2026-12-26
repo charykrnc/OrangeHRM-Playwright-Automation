@@ -9,16 +9,13 @@ export class LoginPage {
 
   constructor(page: Page) {
     this.page = page;
-
     this.username = page.getByPlaceholder('Username');
     this.password = page.getByPlaceholder('Password');
     this.loginButton = page.getByRole('button', { name: 'Login' });
   }
 
   async navigate() {
-    await this.page.goto(
-      'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'
-    );
+    await this.page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');
   }
 
   async login(username: string, password: string) {
