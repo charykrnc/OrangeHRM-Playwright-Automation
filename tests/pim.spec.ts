@@ -1,7 +1,7 @@
 import { PimEmployeePage, type EmployeeFilters } from '../pages/PimEmployeePage';
-import { adminPimTestData } from '../testdata/admin-pim-data';
+import { adminPimTestData } from '../data/admin-pim-data';
 import { expect, test } from './fixtures';
-import { reportStep } from '../utility/report-step';
+import { reportStep } from '../utils/report-step';
 
 const pimData = adminPimTestData.pim;
 const runSuffix = Date.now().toString(36);

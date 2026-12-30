@@ -38,7 +38,7 @@ while keeping each module's test IDs, data, and step labels in its spec.
 ## Add readable execution steps
 
 Wrap user-visible actions and assertions with `reportStep` from
-[`utility/report-step.ts`](./utility/report-step.ts). Supply a description,
+[`utils/report-step.ts`](./utils/report-step.ts). Supply a description,
 expected result, and actual result. Each step records those fields, its status,
 start time, duration, and a screenshot, including when the action fails:
 
@@ -62,7 +62,7 @@ environment label. The report shows whether tests actually overlapped
 and worker names beside each test case. Failed steps are highlighted in red.
 Reports are self-contained so they can be shared as a single HTML file. The
 OrangeHRM and Capgemini logo assets are kept in
-[`utility/assets`](./utility/assets) and embedded into each report. They come
+[`utils/assets`](./utils/assets) and embedded into each report. They come
 from the [OrangeHRM demo](https://opensource-demo.orangehrmlive.com/web/images/ohrm_branding.png)
 and [Capgemini's official site](https://www.capgemini.com/wp-content/themes/capgemini2025/assets/images/capgeminiBlue.svg);
 follow their brand guidelines when sharing reports externally.
@@ -71,7 +71,7 @@ follow their brand guidelines when sharing reports externally.
 
 The data-driven suites provide 80 Admin cases, 80 PIM cases, and 20 cases each
 for Leave, Time, Recruitment, Directory, and Claim (260 total). Test inputs are
-maintained under [`testdata`](./testdata/); page interactions are in the
+maintained under [`data`](./data/); page interactions are in the
 module-specific page objects under [`pages`](./pages/). The cases cover user
 and employee searches, autocomplete no-match behavior, and combinations of
 role, status, employment-status, and employee-scope filters. They are

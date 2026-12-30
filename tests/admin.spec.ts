@@ -1,6 +1,6 @@
-import { reportStep } from '../utility/report-step';
+import { reportStep } from '../utils/report-step';
 import { AdminUsersPage, type AdminUserFilters } from '../pages/AdminUsersPage';
-import { adminPimTestData } from '../testdata/admin-pim-data';
+import { adminPimTestData } from '../data/admin-pim-data';
 import { expect, test } from './fixtures';
 
 const adminData = adminPimTestData.admin;

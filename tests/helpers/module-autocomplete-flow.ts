@@ -3,7 +3,7 @@ import {
   ModuleAutocompletePage,
   type ModuleAutocompleteConfig
 } from '../../pages/ModuleAutocompletePage';
-import { reportStep } from '../../utility/report-step';
+import { reportStep } from '../../utils/report-step';
 
 export interface ModuleAutocompleteFlowText {
   openStepTitle: string;

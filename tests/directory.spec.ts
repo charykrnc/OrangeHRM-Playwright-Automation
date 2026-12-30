@@ -1,4 +1,4 @@
-import { moduleAutocompleteTestData } from '../testdata/module-autocomplete-data';
+import { moduleAutocompleteTestData } from '../data/module-autocomplete-data';
 import { runModuleAutocompleteFlow } from './helpers/module-autocomplete-flow';
 import { test } from './fixtures';
 

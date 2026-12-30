@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { LoginPage } from '../pages/Loginpage';
-import { reportStep } from '../utility/report-step';
+import { reportStep } from '../utils/report-step';
 
 test.describe('OrangeHRM Login Tests', () => {
 

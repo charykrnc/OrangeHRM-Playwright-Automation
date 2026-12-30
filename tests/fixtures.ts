@@ -1,5 +1,5 @@
 import { test as base, expect, type BrowserContext } from '@playwright/test';
-import { LoginPage } from '../pages/Loginpage';
+import { LoginPage } from '../pages/LoginPage';
 
 type WorkerFixtures = {
   workerStorageState: Awaited<ReturnType<BrowserContext['storageState']>>;

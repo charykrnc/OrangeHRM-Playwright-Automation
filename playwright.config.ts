@@ -13,19 +13,19 @@ export default defineConfig({
 
   retries: process.env.CI ? 2 : 0,
 
-  workers: process.env.CI ? 2 : undefined,
+  workers: 1,
 
   reporter: [
     ...githubReporters,
-    ['./utility/console-progress-reporter.ts'],
+    ['./utils/console-progress-reporter.ts'],
     ['html', { open: process.env.CI ? 'never' : 'show' }],
     ['junit', { outputFile: 'test-results/results.xml' }],
-    ['./utility/summary-html-reporter.ts', { outputDir: 'custom-report' }]
+    ['./utils/summary-html-reporter.ts', { outputDir: 'custom-report' }]
   ],
 
   use: {
     baseURL: 'https://opensource-demo.orangehrmlive.com',
-    headless: false,
+    headless: true,
     screenshot: 'only-on-failure',
     trace: 'on-first-retry',
     video:'on-all-retries'
@@ -33,8 +33,32 @@ export default defineConfig({
 
   projects: [
     {
+      name: 'chromium',
+      use: { ...devices['Desktop Chrome'] }
+    },
+    {
+      name: 'chrome',
+      use: { ...devices['Desktop Chrome'], channel: 'chrome' }
+    },
+    {
+      name: 'msedge',
+      use: { ...devices['Desktop Edge'], channel: 'msedge' }
+    },
+    {
+      name: 'firefox',
+      use: { ...devices['Desktop Firefox'] }
+    },
+    {
       name: 'webkit',
       use: { ...devices['Desktop webkit'] }
+    },
+    {
+      name: 'mobile-chrome',
+      use: { ...devices['Pixel 7'] }
+    },
+    {
+      name: 'mobile-safari',
+      use: { ...devices['iPhone 14'] }
     }
   ]
 

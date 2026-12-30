@@ -259,7 +259,7 @@ export default class SummaryHtmlReporter implements Reporter {
   }
 
   private async loadLogo(fileName: string, contentType: string): Promise<string> {
-    const logoPath = path.join(process.cwd(), 'utility', 'assets', fileName);
+    const logoPath = path.join(process.cwd(), 'utils', 'assets', fileName);
     const image = await readFile(logoPath);
 
     return `data:${contentType};base64,${image.toString('base64')}`;
